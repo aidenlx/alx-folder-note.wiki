@@ -16,7 +16,7 @@ If you use `folderv` in regular notes, `target` is required, and the given targe
 
 ## sort
 
-6 sort method are available: 
+There are six sort methods available: 
 
 |    Option    |          Sort By           |
 | :----------: | :------------------------: |
