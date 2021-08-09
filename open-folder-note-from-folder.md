@@ -1,4 +1,4 @@
-The folder with folder note is indicated by a gray underline. 
+The folder with folder note is indicated by a gray underline in the file explorer. 
 
 ![image](https://user-images.githubusercontent.com/31102694/128723532-f16b18e1-16b1-4398-b09a-531bd8191593.png)
 
