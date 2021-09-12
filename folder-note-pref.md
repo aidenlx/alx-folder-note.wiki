@@ -1,6 +1,6 @@
 Folder Note plugin aims to make the folder and its index note working as one. However, behind the scene, the folder notes are still stored separately, not hardwired with its folder, which means there are several strategies to specify and store folder notes (See discussion [Folder as markdown note](https://forum.obsidian.md/t/folder-as-markdown-note/2902/2)).
 
-> Warn❗️: Choose preference wisely, [batch convert folder notes to new preference](https://github.com/aidenlx/alx-folder-note/issues/1) is not yet available
+> experimental [batch convert to new strategy](https://github.com/aidenlx/alx-folder-note/issues/1) is available with folder-note-core v1.2.0+
 
 The three strategies available in alx-folder-note are as follows:
 
